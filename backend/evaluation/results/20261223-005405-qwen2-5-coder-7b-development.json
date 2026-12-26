@@ -1,0 +1,490 @@
+{
+ "config_version": "C2",
+ "model": "qwen2.5-coder:7b",
+ "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+ "licence": "Apache-2.0",
+ "runtime_version": "0.40.19",
+ "think": false,
+ "options": {
+  "temperature": 0.0,
+  "seed": 1,
+  "num_ctx": 8192,
+  "num_predict": 400,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "prompt_version": "P1",
+ "questions_version": "E1",
+ "tamil_reviewed_by": null,
+ "part": "development",
+ "finished_at": "2026-12-23T00:54:04+05:30",
+ "computer": {
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "graphics": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188"
+ },
+ "memory_bytes": {
+  "total": 5148633988,
+  "graphics": 5148633988
+ },
+ "graphics_used_mib": {
+  "before": 163,
+  "after": 5181
+ },
+ "load_s": 7.8,
+ "median_s": 1.92,
+ "worst_s": 2.88,
+ "counts": {
+  "english": {
+   "questions": 11,
+   "RIGHT": 9,
+   "WRONG_REASON": 0,
+   "NO_ANSWER": 0,
+   "WRONG_SEARCH": 2,
+   "FAILED": 0,
+   "focus_asked": 1,
+   "focus_right": 0,
+   "forms_asked": 11,
+   "form_valid_first": 11,
+   "form_valid": 11
+  },
+  "tamil": {
+   "questions": 11,
+   "RIGHT": 1,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 3,
+   "WRONG_SEARCH": 5,
+   "FAILED": 0,
+   "focus_asked": 0,
+   "focus_right": 0,
+   "forms_asked": 11,
+   "form_valid_first": 11,
+   "form_valid": 11
+  },
+  "mixed": {
+   "questions": 11,
+   "RIGHT": 5,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 1,
+   "WRONG_SEARCH": 3,
+   "FAILED": 0,
+   "focus_asked": 0,
+   "focus_right": 0,
+   "forms_asked": 11,
+   "form_valid_first": 11,
+   "form_valid": 11
+  },
+  "romanised": {
+   "questions": 11,
+   "RIGHT": 4,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 5,
+   "WRONG_SEARCH": 0,
+   "FAILED": 0,
+   "focus_asked": 0,
+   "focus_right": 0,
+   "forms_asked": 11,
+   "form_valid_first": 11,
+   "form_valid": 11
+  }
+ },
+ "answers": [
+  {
+   "id": "E01",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000011",
+   "seconds": 2.23,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E03",
+   "language": "english",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000013",
+   "seconds": 2.19,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E06",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS daily_from=23:00:00 daily_to=04:00:00",
+   "seconds": 1.91,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E07",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-10T00:00:00+05:30 end=2026-03-11T00:00:00+05:30 number=+919000000016 direction=INCOMING daily_from=13:00:00 daily_to=15:00:00",
+   "seconds": 2.81,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E08",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": false,
+   "chosen": "DAYS number=+919000000017",
+   "seconds": 1.92,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E11",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E14",
+   "language": "english",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000020",
+   "seconds": 2.12,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E15",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 1.92,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E17",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 1.83,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E20",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.19,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E23",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED INTERNET_DATA",
+   "seconds": 2.22,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E01",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 2.16,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E03",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000013",
+   "seconds": 2.11,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E06",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS daily_from=23:11:00 daily_to=04:04:00",
+   "seconds": 1.92,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E07",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-10T00:00:00+05:30 end=2026-03-11T00:00:00+05:30 number=+919000000016 daily_from=01:00:00 daily_to=03:00:00",
+   "seconds": 2.75,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E08",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000017",
+   "seconds": 2.05,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E11",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E14",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 1.8,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E15",
+   "language": "tamil",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 1.73,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E17",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 1.77,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E20",
+   "language": "tamil",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 2.2,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E23",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000026",
+   "seconds": 2.19,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E01",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000011",
+   "seconds": 2.19,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E03",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000013",
+   "seconds": 2.16,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E06",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS daily_from=23:00:00 daily_to=04:00:00",
+   "seconds": 1.95,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E07",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-10T00:00:00+05:30 end=2026-03-11T00:00:00+05:30 number=+919000000016 daily_from=01:00:00 daily_to=03:00:00",
+   "seconds": 2.88,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E08",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000017",
+   "seconds": 2.08,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E11",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E14",
+   "language": "mixed",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E15",
+   "language": "mixed",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 1.78,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E17",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 1.8,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E20",
+   "language": "mixed",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.75,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E23",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED INTERNET_DATA",
+   "seconds": 2.09,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E01",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000011",
+   "seconds": 2.03,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E03",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E06",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 1.75,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E07",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 1.72,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E08",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 1.84,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E11",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.66,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E14",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 1.81,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E15",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.73,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E17",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 1.8,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E20",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.86,
+   "form_valid_at": 1
+  },
+  {
+   "id": "E23",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED INTERNET_DATA",
+   "seconds": 1.73,
+   "form_valid_at": 1
+  }
+ ]
+}

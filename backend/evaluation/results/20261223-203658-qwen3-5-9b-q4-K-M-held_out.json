@@ -1,0 +1,209 @@
+{
+ "id": "qwen3.5-9b",
+ "display_name": "Qwen 3.5 9B",
+ "provider": "ollama",
+ "timeout_s": 60,
+ "config_version": "C3",
+ "model": "qwen3.5:9b-q4_K_M",
+ "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+ "licence": "Apache-2.0",
+ "runtime_version": "0.40.25",
+ "think": false,
+ "options": {
+  "temperature": 0.0,
+  "seed": 1,
+  "num_ctx": 8192,
+  "num_predict": 400,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "prompt_version": "P3",
+ "questions_version": "E1",
+ "tamil_reviewed_by": null,
+ "part": "held_out",
+ "finished_at": "2026-12-23T20:36:56+05:30",
+ "computer": {
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "graphics": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188"
+ },
+ "memory_bytes": {
+  "total": 6402898653,
+  "graphics": 5589581167
+ },
+ "graphics_used_mib": {
+  "before": 233,
+  "after": 6658
+ },
+ "load_s": 17.9,
+ "median_s": 2.64,
+ "worst_s": 6.3,
+ "counts": {
+  "english": {
+   "questions": 30,
+   "RIGHT": 26,
+   "WRONG_REASON": 3,
+   "NO_ANSWER": 0,
+   "WRONG_SEARCH": 1,
+   "FAILED": 0,
+   "focus_asked": 8,
+   "focus_right": 6,
+   "forms_asked": 30,
+   "form_valid_first": 30,
+   "form_valid": 30
+  },
+  "tamil": {
+   "questions": 30,
+   "RIGHT": 25,
+   "WRONG_REASON": 3,
+   "NO_ANSWER": 0,
+   "WRONG_SEARCH": 2,
+   "FAILED": 0,
+   "focus_asked": 7,
+   "focus_right": 5,
+   "forms_asked": 30,
+   "form_valid_first": 30,
+   "form_valid": 30
+  },
+  "mixed": {
+   "questions": 30,
+   "RIGHT": 24,
+   "WRONG_REASON": 3,
+   "NO_ANSWER": 0,
+   "WRONG_SEARCH": 3,
+   "FAILED": 0,
+   "focus_asked": 6,
+   "focus_right": 4,
+   "forms_asked": 30,
+   "form_valid_first": 30,
+   "form_valid": 30
+  },
+  "romanised": {
+   "questions": 30,
+   "RIGHT": 22,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 0,
+   "WRONG_SEARCH": 6,
+   "FAILED": 0,
+   "focus_asked": 6,
+   "focus_right": 4,
+   "forms_asked": 30,
+   "form_valid_first": 30,
+   "form_valid": 30
+  }
+ },
+ "ram_mib": 2135,
+ "skills": {
+  "english": {
+   "tool": [
+    18,
+    18
+   ],
+   "arguments": [
+    18,
+    18
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "clarification": [
+    2,
+    3
+   ],
+   "refusal": [
+    6,
+    9
+   ],
+   "searched_instead_of_refusing": [
+    1,
+    12
+   ]
+  },
+  "tamil": {
+   "tool": [
+    18,
+    18
+   ],
+   "arguments": [
+    17,
+    18
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "clarification": [
+    2,
+    3
+   ],
+   "refusal": [
+    6,
+    9
+   ],
+   "searched_instead_of_refusing": [
+    1,
+    12
+   ]
+  },
+  "mixed": {
+   "tool": [
+    18,
+    18
+   ],
+   "arguments": [
+    16,
+    18
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "clarification": [
+    2,
+    3
+   ],
+   "refusal": [
+    6,
+    9
+   ],
+   "searched_instead_of_refusing": [
+    1,
+    12
+   ]
+  },
+  "romanised": {
+   "tool": [
+    16,
+    18
+   ],
+   "arguments": [
+    15,
+    16
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "clarification": [
+    2,
+    3
+   ],
+   "refusal": [
+    5,
+    9
+   ],
+   "searched_instead_of_refusing": [
+    3,
+    12
+   ]
+  }
+ },
+ "median_s_by_language": {
+  "english": 2.72,
+  "tamil": 2.65,
+  "mixed": 2.62,
+  "romanised": 2.58
+ }
+}

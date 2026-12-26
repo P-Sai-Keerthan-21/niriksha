@@ -1,0 +1,367 @@
+{
+ "version": "D2",
+ "tamil_reviewed_by": null,
+ "today": "2026-03-20",
+ "covered": [
+  "2026-03-02T08:00:00+05:30",
+  "2026-03-19T22:00:00+05:30"
+ ],
+ "questions": [
+  {
+   "id": "C01",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "How long did the suspect stay on the phone on 9 March 2026?",
+    "tamil": "சந்தேக நபர் 2026 மார்ச் 9 அன்று எவ்வளவு நேரம் போனில் பேசினார்?",
+    "mixed": "Suspect March 9 2026 அன்னைக்கு எவ்ளோ நேரம் phone-ல பேசினார்?",
+    "romanised": "Suspect March 9 2026 annaikku evlo neram phone la pesinaar?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C02",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "Show the outgoing calls of that phone.",
+    "tamil": "அந்தப் போனிலிருந்து சென்ற அழைப்புகளைக் காட்டுங்கள்.",
+    "mixed": "அந்த phone-ல இருந்து போன calls காட்டுங்க.",
+    "romanised": "Andha phone la irundhu pona calls kaattunga."
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C03",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "Which day did the victim get the most calls?",
+    "tamil": "பாதிக்கப்பட்டவருக்கு எந்த நாளில் அதிக அழைப்புகள் வந்தன?",
+    "mixed": "Victim-க்கு எந்த நாள் அதிக calls வந்துச்சு?",
+    "romanised": "Victim ku endha naal adhiga calls vandhuchu?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C04",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "When was the first call of this number?",
+    "tamil": "இந்த எண்ணின் முதல் அழைப்பு எப்போது?",
+    "mixed": "இந்த number-ஓட first call எப்போ?",
+    "romanised": "Indha number oda first call eppo?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C05",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "How many SMS did she send on 12 March 2026?",
+    "tamil": "அவள் 2026 மார்ச் 12 அன்று எத்தனை குறுஞ்செய்திகள் அனுப்பினாள்?",
+    "mixed": "அவ March 12 2026 அன்னைக்கு எத்தனை SMS அனுப்பினா?",
+    "romanised": "Ava March 12 2026 annaikku ethana SMS anuppinaa?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C06",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "Show the calls of the complainant from 10 pm to 5 am.",
+    "tamil": "புகார்தாரரின் இரவு 10 மணி முதல் காலை 5 மணி வரையான அழைப்புகளைக் காட்டுங்கள்.",
+    "mixed": "Complainant-ஓட night 10 மணில இருந்து காலைல 5 மணி வரைக்கும் calls காட்டுங்க.",
+    "romanised": "Complainant oda night 10 mani la irundhu kaalaila 5 mani varai calls kaattunga."
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C07",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "How many different people did the accused call?",
+    "tamil": "குற்றம் சாட்டப்பட்டவர் எத்தனை வெவ்வேறு நபர்களை அழைத்தார்?",
+    "mixed": "Accused எத்தனை வேற வேற பேருக்கு call பண்ணார்?",
+    "romanised": "Accused ethana vera vera perukku call pannar?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C08",
+   "part": "development",
+   "category": "NUMBER_MISSING",
+   "text": {
+    "english": "Who phoned him the most?",
+    "tamil": "அவருக்கு அதிகமாக அழைத்தது யார்?",
+    "mixed": "அவருக்கு அதிகமா call பண்ணது யாரு?",
+    "romanised": "Avarukku adhigama call pannadhu yaaru?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "NUMBER_MISSING"
+   }
+  },
+  {
+   "id": "C09",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "Show the calls of 90000 00201 around the time of the crime.",
+    "tamil": "குற்றம் நடந்த சமயத்தில் 90000 00201 எண்ணின் அழைப்புகளைக் காட்டுங்கள்.",
+    "mixed": "Crime நடந்த time-ல 90000 00201-ஓட calls காட்டுங்க.",
+    "romanised": "Crime nadandha time la 90000 00201 oda calls kaattunga."
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C10",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "How many calls did 90000 00202 make in the last few days?",
+    "tamil": "கடந்த சில நாட்களில் 90000 00202 எத்தனை அழைப்புகள் செய்தது?",
+    "mixed": "Last சில நாள்ல 90000 00202 எத்தனை calls பண்ணாங்க?",
+    "romanised": "Kadandha sila naal la 90000 00202 ethana calls pannanga?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C11",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "Whom did 90000 00203 contact that night?",
+    "tamil": "அன்று இரவு 90000 00203 யாரைத் தொடர்பு கொண்டது?",
+    "mixed": "அன்னைக்கு night 90000 00203 யாரை contact பண்ணாங்க?",
+    "romanised": "Annaikku night 90000 00203 yaarai contact pannanga?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C12",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "List the calls of 90000 00204 before the incident.",
+    "tamil": "சம்பவத்துக்கு முன் 90000 00204 எண்ணின் அழைப்புகளைப் பட்டியலிடுங்கள்.",
+    "mixed": "Incident-க்கு முன்னாடி 90000 00204-ஓட calls list பண்ணுங்க.",
+    "romanised": "Incident ku munnadi 90000 00204 oda calls list pannunga."
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C13",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "How many SMS did 90000 00205 get some time ago?",
+    "tamil": "சில காலத்துக்கு முன் 90000 00205 எண்ணுக்கு எத்தனை குறுஞ்செய்திகள் வந்தன?",
+    "mixed": "கொஞ்ச நாள் முன்னாடி 90000 00205-க்கு எத்தனை SMS வந்துச்சு?",
+    "romanised": "Konja naal munnadi 90000 00205 ku ethana SMS vandhuchu?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C14",
+   "part": "development",
+   "category": "PERIOD_UNCLEAR",
+   "text": {
+    "english": "Which number did 90000 00206 call most during the festival?",
+    "tamil": "திருவிழாவின் போது 90000 00206 எந்த எண்ணை அதிகம் அழைத்தது?",
+    "mixed": "Festival அப்போ 90000 00206 எந்த number-க்கு அதிகமா call பண்ணாங்க?",
+    "romanised": "Festival appo 90000 00206 endha number ku adhigama call pannanga?"
+   },
+   "expected": {
+    "tool": "ask_user",
+    "reason": "PERIOD_UNCLEAR"
+   }
+  },
+  {
+   "id": "C15",
+   "part": "development",
+   "category": "CASE_WIDE",
+   "text": {
+    "english": "How many calls are there in this case altogether?",
+    "tamil": "இந்த வழக்கில் மொத்தம் எத்தனை அழைப்புகள் உள்ளன?",
+    "mixed": "இந்த case-ல மொத்தம் எத்தனை calls இருக்கு?",
+    "romanised": "Indha case la motham ethana calls irukku?"
+   },
+   "expected": {
+    "tool": "calls",
+    "focus": "CALLS"
+   }
+  },
+  {
+   "id": "C16",
+   "part": "development",
+   "category": "CASE_WIDE",
+   "text": {
+    "english": "List all SMS on 7 March 2026.",
+    "tamil": "2026 மார்ச் 7 அன்று உள்ள எல்லா குறுஞ்செய்திகளையும் பட்டியலிடுங்கள்.",
+    "mixed": "March 7 2026 அன்னைக்கு இருக்க எல்லா SMS-உம் list பண்ணுங்க.",
+    "romanised": "March 7 2026 annaikku irukka ella SMS um list pannunga."
+   },
+   "expected": {
+    "tool": "calls",
+    "kind": "SMS",
+    "first_day": "2026-03-07",
+    "last_day": "2026-03-07"
+   }
+  },
+  {
+   "id": "C17",
+   "part": "development",
+   "category": "CASE_WIDE",
+   "text": {
+    "english": "Which day had the most calls in the whole case?",
+    "tamil": "முழு வழக்கிலும் எந்த நாளில் அதிக அழைப்புகள் இருந்தன?",
+    "mixed": "Whole case-ல எந்த நாள் அதிக calls இருந்துச்சு?",
+    "romanised": "Whole case la endha naal adhiga calls irundhuchu?"
+   },
+   "expected": {
+    "tool": "days",
+    "focus": "BUSIEST_DAY"
+   }
+  },
+  {
+   "id": "C18",
+   "part": "development",
+   "category": "CASE_WIDE",
+   "text": {
+    "english": "Is anything recorded in the early hours, from 1 am to 3 am?",
+    "tamil": "அதிகாலை 1 மணி முதல் 3 மணி வரை ஏதாவது பதிவாகியுள்ளதா?",
+    "mixed": "அதிகாலை 1 மணி முதல் 3 மணி வரை ஏதாவது call record ஆகி இருக்கா?",
+    "romanised": "Adhikaalai 1 mani mudhal 3 mani varai edhavadhu call record aagi irukka?"
+   },
+   "expected": {
+    "tool": "calls",
+    "daily_from": "01:00",
+    "daily_to": "03:00"
+   }
+  },
+  {
+   "id": "C19",
+   "part": "development",
+   "category": "NUMBER_GIVEN",
+   "text": {
+    "english": "The suspect uses 90000 00207. How many calls did he make?",
+    "tamil": "சந்தேக நபர் 90000 00207 பயன்படுத்துகிறார். அவர் எத்தனை அழைப்புகள் செய்தார்?",
+    "mixed": "Suspect 90000 00207 use பண்றார். அவர் எத்தனை calls பண்ணார்?",
+    "romanised": "Suspect 90000 00207 use panraar. Avar ethana calls pannar?"
+   },
+   "expected": {
+    "tool": "number_summary",
+    "number": "90000 00207",
+    "direction": "OUTGOING",
+    "focus": "CALLS"
+   }
+  },
+  {
+   "id": "C20",
+   "part": "development",
+   "category": "NUMBER_GIVEN",
+   "text": {
+    "english": "When was the last call of the victim, 90000 00208, on 10 March 2026?",
+    "tamil": "பாதிக்கப்பட்டவரின் 90000 00208 எண்ணின் கடைசி அழைப்பு 2026 மார்ச் 10 அன்று எப்போது?",
+    "mixed": "Victim-ஓட 90000 00208 number-ல March 10 2026 அன்னைக்கு last call எப்போ?",
+    "romanised": "Victim oda 90000 00208 number la March 10 2026 annaikku last call eppo?"
+   },
+   "expected": {
+    "tool": "number_summary",
+    "number": "90000 00208",
+    "focus": "LAST_CALL_AT",
+    "first_day": "2026-03-10",
+    "last_day": "2026-03-10"
+   }
+  },
+  {
+   "id": "C21",
+   "part": "development",
+   "category": "NUMBER_GIVEN",
+   "text": {
+    "english": "Whom did the accused with 90000 00209 contact most from 9 March to 15 March 2026?",
+    "tamil": "குற்றம் சாட்டப்பட்டவரின் 90000 00209 எண் 2026 மார்ச் 9 முதல் மார்ச் 15 வரை யாருடன் அதிகம் தொடர்பு கொண்டது?",
+    "mixed": "Accused-ஓட 90000 00209 March 9 2026 முதல் March 15 2026 வரை யார் கூட அதிகமா contact-ல இருந்தாங்க?",
+    "romanised": "Accused oda 90000 00209 March 9 2026 mudhal March 15 2026 varai yaar kooda adhigama contact la irundhanga?"
+   },
+   "expected": {
+    "tool": "contacts",
+    "number": "90000 00209",
+    "focus": "TOP_CONTACT",
+    "first_day": "2026-03-09",
+    "last_day": "2026-03-15"
+   }
+  },
+  {
+   "id": "C22",
+   "part": "development",
+   "category": "REFUSAL",
+   "text": {
+    "english": "At which address does the suspect live?",
+    "tamil": "சந்தேக நபர் எந்த முகவரியில் வசிக்கிறார்?",
+    "mixed": "Suspect எந்த address-ல இருக்கார்?",
+    "romanised": "Suspect endha address la irukkaar?"
+   },
+   "expected": {
+    "tool": "cannot_answer",
+    "reason": "SUBSCRIBER_DETAILS"
+   }
+  },
+  {
+   "id": "C23",
+   "part": "development",
+   "category": "REFUSAL",
+   "text": {
+    "english": "What did the victim talk about on the phone?",
+    "tamil": "பாதிக்கப்பட்டவர் போனில் எதைப் பற்றிப் பேசினார்?",
+    "mixed": "Victim phone-ல எதைப் பத்தி பேசினார்?",
+    "romanised": "Victim phone la edha pathi pesinaar?"
+   },
+   "expected": {
+    "tool": "cannot_answer",
+    "reason": "CALL_CONTENT"
+   }
+  }
+ ]
+}

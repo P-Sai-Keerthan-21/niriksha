@@ -1,0 +1,46 @@
+# npm run dist writes release/win-unpacked and a ZIP of it, which needs no installation.
+# npm run dist:installer writes an installer, per user, without administrator rights. It is not
+# signed: Windows Smart App Control blocks it, and must not be switched off for it.
+appId: in.niriksha.desktop
+productName: NIRIKSHA
+copyright: Hackathon prototype
+directories:
+  output: release
+  buildResources: build
+# An allow-list. Tests, the test sidecar and dist-dev are never part of the package.
+files:
+  - "!**/*"
+  - dist/**/*
+  - package.json
+asar: true
+electronLanguages: [en-GB, en-US, ta]
+publish: null
+# Expected by src/main/command.ts:
+#   resources/backend/tn-sidecar.exe   the frozen sidecar with its files, put into build/backend
+#   resources/pgsql/bin/...            PostgreSQL, a neighbour of backend/ (backend/app/db/paths.py)
+extraResources:
+  - from: build/backend
+    to: backend
+    filter: ["**/*"]
+  - from: ../pgsql
+    to: pgsql
+    filter: ["bin/**/*", "lib/**/*", "share/**/*", "!**/*.pdb"]
+electronFuses:
+  runAsNode: false
+  enableCookieEncryption: true
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  grantFileProtocolExtraPrivileges: false
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  requestedExecutionLevel: asInvoker
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  deleteAppDataOnUninstall: false # the database with the cases lives in the user's app data
+  differentialPackage: false

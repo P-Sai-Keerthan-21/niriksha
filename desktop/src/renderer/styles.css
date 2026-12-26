@@ -1,0 +1,204 @@
+@import "tailwindcss" source("./");
+@import "./fonts.css";
+
+/* ----- Tokens: the only place with colours. One accent; the rest is neutral or a status.
+   Rules and reasons: docs/ui/DESIGN_SYSTEM.md ----- */
+:root {
+  color-scheme: light;
+  --page: #f3f5f6;
+  --surface: #ffffff;
+  --sunken: #eaeef0;
+  --line: #d5dcdf;
+  --edge: #7d8a91; /* borders of controls: 3:1 against the surface */
+  --ink: #18222a;
+  --muted: #51606a;
+  --accent: #0f5b70;
+  --accent-strong: #0a4657;
+  --accent-soft: #e2eff2;
+  --on-accent: #ffffff;
+  --ok: #1c6439;
+  --ok-soft: #e4f2e9;
+  --warn: #714b00;
+  --warn-soft: #fbf0d6;
+  --bad: #9c2720;
+  --bad-soft: #fae9e7;
+  --veil: rgb(15 25 32 / 45%);
+  /* Kinds of record in charts. Checked for colour blindness and contrast; always with a name. */
+  --kind-call: #007fa0;
+  --kind-sms: #c26a00;
+  --kind-session: #6b5bc2;
+  --kind-payment: #2f8f4e;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #11171b;
+  --surface: #1a2227;
+  --sunken: #242e34;
+  --line: #35424a;
+  --edge: #82929b;
+  --ink: #e6ecef;
+  --muted: #a9b7be;
+  --accent: #74c4d8;
+  --accent-strong: #97d5e4;
+  --accent-soft: #1d3a44;
+  --on-accent: #0c1d23;
+  --ok: #86d3a2;
+  --ok-soft: #1b3726;
+  --warn: #ecc471;
+  --warn-soft: #3b2f14;
+  --bad: #f3a59d;
+  --bad-soft: #452420;
+  --veil: rgb(0 0 0 / 60%);
+  --kind-call: #2a9ec4;
+  --kind-sms: #d17f24;
+  --kind-session: #8f7fe0;
+  --kind-payment: #3f9d5e;
+}
+/* Menu, status bar and messages: navy in both themes, so that the program frames the case. */
+.frame {
+  color-scheme: dark;
+  color: var(--ink);
+  --page: #0d1922;
+  --surface: #12212c;
+  --sunken: #1c303d;
+  --line: #2a404d;
+  --edge: #7f939e;
+  --ink: #e8eef1;
+  --muted: #a7b8c1;
+  --accent: #5cc3d6;
+  --accent-strong: #97dbe7;
+  --accent-soft: #1d3a48;
+  --on-accent: #0c1d23;
+  --ok: #86d3a2;
+  --ok-soft: #1b3a2c;
+  --warn: #ecc471;
+  --warn-soft: #3b3216;
+  --bad: #f3a59d;
+  --bad-soft: #4a2626;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-veil: var(--veil);
+  --color-kind-call: var(--kind-call);
+  --color-kind-sms: var(--kind-sms);
+  --color-kind-session: var(--kind-session);
+  --color-kind-payment: var(--kind-payment);
+  --animate-appear: appear 160ms ease-out;
+  --animate-slide: slide 180ms cubic-bezier(0.2, 0, 0, 1);
+  --animate-unknown: unknown 1.4s ease-in-out infinite;
+  --font-sans: "Noto Sans", "Noto Sans Tamil", sans-serif;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.55;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.45;
+  --text-xl: 1.375rem;
+  --text-xl--line-height: 1.35;
+  --radius-md: 6px;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-page font-sans text-base text-ink antialiased;
+    overflow: hidden;
+    font-variant-numeric: tabular-nums;
+  }
+  /* Tamil letters are taller and its words longer. */
+  :lang(ta) {
+    line-height: 1.65;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  td,
+  dd,
+  li {
+    overflow-wrap: break-word;
+  }
+  button:not(:disabled),
+  summary,
+  select,
+  label:has(input[type="checkbox"]) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  summary {
+    list-style: none;
+  }
+  dialog::backdrop {
+    background: var(--veil);
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--accent);
+  }
+}
+
+/* Short, and only where something opened or runs. Off for people who asked for less motion. */
+@keyframes appear {
+  from { opacity: 0; }
+}
+@keyframes slide {
+  from { opacity: 0; transform: translateX(16px); }
+}
+@keyframes unknown {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+
+/* Colours answer at once; the button gives way a little when it is pressed. */
+@utility reacts {
+  transition: background-color 120ms, border-color 120ms, color 120ms, opacity 120ms, transform 80ms;
+  &:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+}
+
+@custom-variant short (@media (max-height: 620px));
+
+@utility control {
+  @apply min-h-9 w-full rounded-md border border-edge bg-surface px-2.5 py-1.5 text-base text-ink
+    placeholder:text-muted disabled:border-line disabled:bg-sunken disabled:text-muted
+    aria-invalid:border-bad aria-invalid:outline-bad;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

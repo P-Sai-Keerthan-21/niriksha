@@ -1,0 +1,92 @@
+{
+ "note": "Counted by scripts/make_demo_data.py while writing the files, not by the app.",
+ "case_a": {
+  "incident_date": "2026-03-12",
+  "files": {
+   "SYN_A_CDR_caller.csv": [
+    108,
+    2
+   ],
+   "SYN_A_CDR_account_holder.xlsx": [
+    28,
+    0
+   ],
+   "SYN_A_BANK_statement.csv": [
+    5,
+    0
+   ],
+   "SYN_A_IPDR_sessions.csv": [
+    3,
+    0
+   ],
+   "SYN_A_CAF_caller.pdf": [
+    1,
+    0
+   ]
+  },
+  "caller": {
+   "number": "+919000000201",
+   "calls": 108,
+   "contacts": 35,
+   "outgoing": 84,
+   "top_contact": [
+    "+919000000202",
+    23
+   ]
+  },
+  "calls_with_victim": 3,
+  "calls_on_incident_day": 25,
+  "leads": {
+   "NIGHT_ACTIVITY": [
+    "+919000000201",
+    "+919000000202"
+   ],
+   "ACTIVITY_SPIKE": [
+    "+919000000201"
+   ],
+   "CALL_FORWARDING": [
+    "+919000000301"
+   ],
+   "RAPID_CREDIT_DEBIT": [
+    "000111222333"
+   ],
+   "ROUND_AMOUNTS": [
+    "000111222333"
+   ],
+   "SHARED_IP": [
+    "203.0.113.45"
+   ]
+  },
+  "links_with_case_b": {
+   "PHONE": [
+    "+919000000102",
+    "+919000000201"
+   ],
+   "IMEI": [
+    "352099001761481"
+   ],
+   "BANK_ACCOUNT": [
+    "000111222333"
+   ]
+  }
+ },
+ "scan": {
+  "file": "SYN_A_BANK_receiver_scan.pdf",
+  "account": "555444333222",
+  "rows": 3,
+  "credit_paise": 3000000,
+  "debit_paise": 3000000
+ },
+ "case_b": {
+  "files": {
+   "SYN_B_CDR_victim.csv": [
+    4,
+    0
+   ],
+   "SYN_B_BANK_statement.csv": [
+    1,
+    0
+   ]
+  }
+ }
+}

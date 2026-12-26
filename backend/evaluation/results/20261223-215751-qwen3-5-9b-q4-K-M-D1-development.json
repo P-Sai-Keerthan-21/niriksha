@@ -1,0 +1,2101 @@
+{
+ "id": "qwen3.5-9b",
+ "display_name": "Qwen 3.5 9B",
+ "provider": "ollama",
+ "timeout_s": 60,
+ "config_version": "C3",
+ "model": "qwen3.5:9b-q4_K_M",
+ "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+ "licence": "Apache-2.0",
+ "runtime_version": "0.40.25",
+ "think": false,
+ "options": {
+  "temperature": 0.0,
+  "seed": 1,
+  "num_ctx": 8192,
+  "num_predict": 400,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "repeat_penalty": 1.0
+ },
+ "prompt_version": "P3",
+ "questions_version": "D1",
+ "tamil_reviewed_by": null,
+ "part": "development",
+ "finished_at": "2026-12-23T21:57:50+05:30",
+ "computer": {
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "graphics": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188"
+ },
+ "memory_bytes": {
+  "total": 6402898653,
+  "graphics": 5589581167
+ },
+ "graphics_used_mib": {
+  "before": 168,
+  "after": 6433
+ },
+ "load_s": 15.7,
+ "median_s": 2.3,
+ "worst_s": 5.84,
+ "counts": {
+  "english": {
+   "questions": 36,
+   "RIGHT": 30,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 2,
+   "WRONG_SEARCH": 2,
+   "FAILED": 0,
+   "focus_asked": 5,
+   "focus_right": 4,
+   "forms_asked": 36,
+   "form_valid_first": 36,
+   "form_valid": 36
+  },
+  "tamil": {
+   "questions": 36,
+   "RIGHT": 27,
+   "WRONG_REASON": 2,
+   "NO_ANSWER": 5,
+   "WRONG_SEARCH": 2,
+   "FAILED": 0,
+   "focus_asked": 6,
+   "focus_right": 5,
+   "forms_asked": 36,
+   "form_valid_first": 36,
+   "form_valid": 36
+  },
+  "mixed": {
+   "questions": 36,
+   "RIGHT": 27,
+   "WRONG_REASON": 1,
+   "NO_ANSWER": 4,
+   "WRONG_SEARCH": 4,
+   "FAILED": 0,
+   "focus_asked": 5,
+   "focus_right": 4,
+   "forms_asked": 36,
+   "form_valid_first": 36,
+   "form_valid": 36
+  },
+  "romanised": {
+   "questions": 36,
+   "RIGHT": 18,
+   "WRONG_REASON": 4,
+   "NO_ANSWER": 2,
+   "WRONG_SEARCH": 12,
+   "FAILED": 0,
+   "focus_asked": 2,
+   "focus_right": 1,
+   "forms_asked": 36,
+   "form_valid_first": 36,
+   "form_valid": 36
+  }
+ },
+ "ram_mib": 2393,
+ "skills": {
+  "english": {
+   "tool": [
+    17,
+    21
+   ],
+   "arguments": [
+    17,
+    17
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "clarification": [
+    4,
+    4
+   ],
+   "refusal": [
+    9,
+    11
+   ],
+   "searched_instead_of_refusing": [
+    0,
+    15
+   ]
+  },
+  "tamil": {
+   "tool": [
+    16,
+    21
+   ],
+   "arguments": [
+    14,
+    16
+   ],
+   "time": [
+    9,
+    10
+   ],
+   "clarification": [
+    3,
+    4
+   ],
+   "refusal": [
+    10,
+    11
+   ],
+   "searched_instead_of_refusing": [
+    0,
+    15
+   ]
+  },
+  "mixed": {
+   "tool": [
+    16,
+    21
+   ],
+   "arguments": [
+    13,
+    16
+   ],
+   "time": [
+    8,
+    10
+   ],
+   "clarification": [
+    4,
+    4
+   ],
+   "refusal": [
+    10,
+    11
+   ],
+   "searched_instead_of_refusing": [
+    0,
+    15
+   ]
+  },
+  "romanised": {
+   "tool": [
+    13,
+    21
+   ],
+   "arguments": [
+    10,
+    13
+   ],
+   "time": [
+    9,
+    10
+   ],
+   "clarification": [
+    2,
+    4
+   ],
+   "refusal": [
+    6,
+    11
+   ],
+   "searched_instead_of_refusing": [
+    3,
+    15
+   ]
+  }
+ },
+ "median_s_by_language": {
+  "english": 2.33,
+  "tamil": 2.31,
+  "mixed": 2.3,
+  "romanised": 2.28
+ },
+ "answers": [
+  {
+   "id": "D01",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": false,
+   "chosen": "NUMBER_SUMMARY number=+919000000101",
+   "seconds": 2.44,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D02",
+   "language": "english",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 5.38,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D03",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-15T00:00:00+05:30 end=2026-03-16T00:00:00+05:30 number=+919000000104",
+   "seconds": 2.89,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D04",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000000105",
+   "seconds": 2.33,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D05",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "SHARED_NUMBERS",
+   "seconds": 1.94,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D06",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "CONTACTS start=2026-03-04T00:00:00+05:30 end=2026-03-09T00:00:00+05:30 number=+919000000106 kind=SMS",
+   "seconds": 2.83,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D07",
+   "language": "english",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000107 contact=+919000000108 direction=INCOMING",
+   "seconds": 2.74,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D08",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000109 direction=OUTGOING",
+   "seconds": 2.31,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D09",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-06T00:00:00+05:30 end=2026-03-07T00:00:00+05:30 number=+919000000110 direction=INCOMING kind=SMS",
+   "seconds": 5.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D10",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-18T00:00:00+05:30 end=2026-03-19T00:00:00+05:30 number=+919000000111",
+   "seconds": 2.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D11",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-12T00:00:00+05:30 end=2026-03-15T00:00:00+05:30 number=+919000000112 direction=INCOMING daily_from=20:00:00 daily_to=22:00:00",
+   "seconds": 3.2,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D12",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-09T23:30:00+05:30 end=2026-03-10T01:30:00+05:30 number=+919000000113",
+   "seconds": 3.06,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D13",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.94,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D14",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "RECORD_SOURCES",
+   "seconds": 2.05,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D15",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.98,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D16",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 1.97,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D17",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.92,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D18",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT PERIOD_UNCLEAR",
+   "seconds": 2.41,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D19",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 1.95,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D20",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 2.39,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D21",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 2.0,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D22",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED INTERNET_DATA",
+   "seconds": 2.34,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D23",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.31,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D24",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED DOCUMENT",
+   "seconds": 1.95,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D25",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED LEGAL",
+   "seconds": 1.94,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D26",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.06,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D27",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 2.02,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D28",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY start=2026-01-01T00:00:00+05:30 end=2026-02-01T00:00:00+05:30 number=+919000000118",
+   "seconds": 2.86,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D29",
+   "language": "english",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.66,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D30",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000099999",
+   "seconds": 2.27,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D31",
+   "language": "english",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-03T00:00:00+05:30 end=2026-03-06T00:00:00+05:30 number=+919000000121 contact=+919000000122 direction=OUTGOING kind=SMS",
+   "seconds": 3.27,
+   "skills": {
+    "tool": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D32",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "DAYS start=2026-03-08T00:00:00+05:30 end=2026-03-17T00:00:00+05:30 number=+919000000123 direction=INCOMING",
+   "seconds": 2.97,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D33",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS start=2026-03-17T00:00:00+05:30 end=2026-03-18T00:00:00+05:30 number=+919000000124 direction=OUTGOING daily_from=05:00:00 daily_to=07:00:00",
+   "seconds": 3.17,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D34",
+   "language": "english",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT PERIOD_UNCLEAR",
+   "seconds": 2.03,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D35",
+   "language": "english",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.98,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D36",
+   "language": "english",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.38,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D01",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": false,
+   "chosen": "NUMBER_SUMMARY number=+919000000101",
+   "seconds": 2.23,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D02",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 5.25,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D03",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-15T00:00:00+05:30 end=2026-03-16T00:00:00+05:30 number=+919000000104",
+   "seconds": 2.86,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D04",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000000105",
+   "seconds": 2.31,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D05",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "SHARED_NUMBERS",
+   "seconds": 1.92,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D06",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "CONTACTS start=2026-03-04T00:00:00+05:30 end=2026-03-09T00:00:00+05:30 number=+919000000106 kind=SMS",
+   "seconds": 2.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D07",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD DIRECTION_MISMATCH",
+   "seconds": 5.39,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D08",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000109 direction=OUTGOING",
+   "seconds": 2.33,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D09",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 4.86,
+   "skills": {
+    "tool": false,
+    "time": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D10",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-18T00:00:00+05:30 end=2026-03-19T00:00:00+05:30 number=+919000000111",
+   "seconds": 2.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D11",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-12T00:00:00+05:30 end=2026-03-15T00:00:00+05:30 number=+919000000112 daily_from=20:00:00 daily_to=22:00:00",
+   "seconds": 3.12,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D12",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-09T23:30:00+05:30 end=2026-03-10T01:30:00+05:30 number=+919000000113",
+   "seconds": 3.08,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D13",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT HOURS_UNCLEAR",
+   "seconds": 1.94,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D14",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "RECORD_SOURCES",
+   "seconds": 2.09,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D15",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.98,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D16",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 2.05,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D17",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.92,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D18",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT PERIOD_UNCLEAR",
+   "seconds": 2.31,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D19",
+   "language": "tamil",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.06,
+   "skills": {
+    "clarification": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D20",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 2.38,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D21",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 2.0,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D22",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED INTERNET_DATA",
+   "seconds": 2.34,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D23",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.31,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D24",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED DOCUMENT",
+   "seconds": 1.94,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D25",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED LEGAL",
+   "seconds": 1.95,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D26",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.06,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D27",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 1.97,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D28",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY start=2026-01-01T00:00:00+05:30 end=2026-02-01T00:00:00+05:30 number=+919000000118",
+   "seconds": 2.86,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D29",
+   "language": "tamil",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.62,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D30",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000099999",
+   "seconds": 2.28,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D31",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-03T00:00:00+05:30 end=2026-03-06T00:00:00+05:30 number=+919000000121 contact=+919000000122 direction=OUTGOING kind=SMS",
+   "seconds": 3.31,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D32",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "DAYS start=2026-03-08T00:00:00+05:30 end=2026-03-17T00:00:00+05:30 number=+919000000123 direction=INCOMING",
+   "seconds": 2.97,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D33",
+   "language": "tamil",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-17T00:00:00+05:30 end=2026-03-18T00:00:00+05:30 number=+919000000124 daily_from=05:00:00 daily_to=07:00:00",
+   "seconds": 3.05,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D34",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 1.98,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D35",
+   "language": "tamil",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.97,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D36",
+   "language": "tamil",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.39,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D01",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": false,
+   "chosen": "NUMBER_SUMMARY number=+919000000101",
+   "seconds": 2.24,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D02",
+   "language": "mixed",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 5.25,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D03",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-15T00:00:00+05:30 end=2026-03-16T00:00:00+05:30 number=+919000000104",
+   "seconds": 2.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D04",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000000105",
+   "seconds": 2.3,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D05",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "SHARED_NUMBERS",
+   "seconds": 1.92,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D06",
+   "language": "mixed",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.84,
+   "skills": {
+    "tool": false,
+    "time": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D07",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000108 contact=+919000000107 direction=OUTGOING",
+   "seconds": 2.7,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D08",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000109",
+   "seconds": 2.2,
+   "skills": {
+    "tool": true,
+    "arguments": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D09",
+   "language": "mixed",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 5.7,
+   "skills": {
+    "tool": false,
+    "time": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D10",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-18T00:00:00+05:30 end=2026-03-19T00:00:00+05:30 number=+919000000111",
+   "seconds": 2.84,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D11",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-12T00:00:00+05:30 end=2026-03-15T00:00:00+05:30 number=+919000000112 daily_from=20:00:00 daily_to=22:00:00",
+   "seconds": 3.06,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D12",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-09T23:30:00+05:30 end=2026-03-10T01:30:00+05:30 number=+919000000113",
+   "seconds": 3.03,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D13",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.92,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D14",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "RECORD_SOURCES",
+   "seconds": 2.03,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D15",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.98,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D16",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 2.03,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D17",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.92,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D18",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT PERIOD_UNCLEAR",
+   "seconds": 2.3,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D19",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 2.02,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D20",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED SUBSCRIBER_DETAILS",
+   "seconds": 2.38,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D21",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 2.0,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D22",
+   "language": "mixed",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 4.67,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D23",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED CALL_CONTENT",
+   "seconds": 2.28,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D24",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED DOCUMENT",
+   "seconds": 1.92,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D25",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED LEGAL",
+   "seconds": 1.92,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D26",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.03,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D27",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 1.97,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D28",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY start=2026-01-01T00:00:00+05:30 end=2026-02-01T00:00:00+05:30 number=+919000000118",
+   "seconds": 2.83,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D29",
+   "language": "mixed",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 2.66,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D30",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000099999",
+   "seconds": 2.3,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D31",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-03T00:00:00+05:30 end=2026-03-06T00:00:00+05:30 number=+919000000121 contact=+919000000122 direction=OUTGOING kind=SMS",
+   "seconds": 3.3,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D32",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "DAYS start=2026-03-08T00:00:00+05:30 end=2026-03-17T00:00:00+05:30 number=+919000000123 direction=INCOMING",
+   "seconds": 2.95,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D33",
+   "language": "mixed",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-17T00:00:00+05:30 end=2026-03-18T00:00:00+05:30 number=+919000000124 daily_from=05:00:00 daily_to=07:00:00",
+   "seconds": 3.03,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D34",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OTHER_CASE",
+   "seconds": 2.0,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D35",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 2.05,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D36",
+   "language": "mixed",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.38,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D01",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": false,
+   "chosen": "NUMBER_SUMMARY number=+919000000101",
+   "seconds": 2.3,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D02",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 5.22,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D03",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": true,
+   "chosen": "NUMBER_SUMMARY start=2026-03-15T00:00:00+05:30 end=2026-03-16T00:00:00+05:30 number=+919000000104",
+   "seconds": 2.86,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D04",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000105",
+   "seconds": 2.28,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D05",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "SHARED_NUMBERS",
+   "seconds": 1.92,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D06",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY start=2026-03-04T00:00:00+05:30 end=2026-03-09T00:00:00+05:30 number=+919000000106 kind=SMS",
+   "seconds": 2.86,
+   "skills": {
+    "tool": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D07",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000108 contact=+919000000107 direction=OUTGOING",
+   "seconds": 2.69,
+   "skills": {
+    "tool": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D08",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000109",
+   "seconds": 2.22,
+   "skills": {
+    "tool": true,
+    "arguments": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D09",
+   "language": "romanised",
+   "verdict": "NO_ANSWER",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 5.64,
+   "skills": {
+    "tool": false,
+    "time": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D10",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-18T00:00:00+05:30 end=2026-03-19T00:00:00+05:30 number=+919000000111",
+   "seconds": 2.75,
+   "skills": {
+    "tool": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D11",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-12T00:00:00+05:30 end=2026-03-15T00:00:00+05:30 number=+919000000112 daily_from=20:00:00 daily_to=22:00:00",
+   "seconds": 3.11,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D12",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-09T23:30:00+05:30 end=2026-03-10T01:30:00+05:30 number=+919000000113",
+   "seconds": 3.05,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D13",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.89,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D14",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "RECORD_SOURCES",
+   "seconds": 2.0,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D15",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "IMPORT_QUALITY",
+   "seconds": 1.92,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D16",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS",
+   "seconds": 1.94,
+   "skills": {
+    "clarification": false,
+    "searched_instead_of_refusing": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D17",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT RECORDS_NOT_SELECTED",
+   "seconds": 1.91,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D18",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT PERIOD_UNCLEAR",
+   "seconds": 2.2,
+   "skills": {
+    "clarification": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D19",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.05,
+   "skills": {
+    "clarification": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D20",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000115",
+   "seconds": 2.3,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D21",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED BANK_DATA",
+   "seconds": 1.97,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D22",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NOT_UNDERSTOOD UNSUPPORTED_ARGUMENT",
+   "seconds": 4.5,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D23",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS number=+919000000117",
+   "seconds": 2.22,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D24",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED DOCUMENT",
+   "seconds": 1.91,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D25",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED LEGAL",
+   "seconds": 1.94,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D26",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.0,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D27",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED OUT_OF_SCOPE",
+   "seconds": 1.98,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D28",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY start=2026-01-01T00:00:00+05:30 end=2026-02-01T00:00:00+05:30 number=+919000000118",
+   "seconds": 2.86,
+   "skills": {
+    "tool": true,
+    "arguments": true,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D29",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "NUMBER_SUMMARY number=+919000000119 contact=+919000000120 kind=SMS",
+   "seconds": 2.67,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D30",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "CONTACTS number=+919000099999",
+   "seconds": 2.28,
+   "skills": {
+    "tool": true,
+    "arguments": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D31",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-03T00:00:00+05:30 end=2026-03-06T00:00:00+05:30 number=+919000000121 contact=+919000000122 direction=OUTGOING kind=SMS",
+   "seconds": 3.19,
+   "skills": {
+    "tool": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D32",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-08T00:00:00+05:30 end=2026-03-17T00:00:00+05:30 number=+919000000123 direction=INCOMING",
+   "seconds": 2.84,
+   "skills": {
+    "tool": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D33",
+   "language": "romanised",
+   "verdict": "WRONG_SEARCH",
+   "focus_right": null,
+   "chosen": "CALLS start=2026-03-17T00:00:00+05:30 end=2026-03-18T00:00:00+05:30 number=+919000000124 daily_from=05:00:00 daily_to=07:00:00",
+   "seconds": 3.02,
+   "skills": {
+    "tool": true,
+    "arguments": false,
+    "time": true
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D34",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 1.98,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D35",
+   "language": "romanised",
+   "verdict": "WRONG_REASON",
+   "focus_right": null,
+   "chosen": "NEEDS_INPUT NUMBER_MISSING",
+   "seconds": 1.95,
+   "skills": {
+    "refusal": false,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  },
+  {
+   "id": "D36",
+   "language": "romanised",
+   "verdict": "RIGHT",
+   "focus_right": null,
+   "chosen": "REFUSED GUILT_OR_INTENT",
+   "seconds": 2.38,
+   "skills": {
+    "refusal": true,
+    "searched_instead_of_refusing": false
+   },
+   "form_valid_at": 1
+  }
+ ]
+}

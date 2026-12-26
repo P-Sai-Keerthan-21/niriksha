@@ -1,0 +1,16 @@
+# Direct runtime dependencies. requirements.lock pins the full set.
+fastapi==0.168.4
+uvicorn==0.58.0
+psycopg[pool]==3.3.10  # with pgsql/bin/libpq.dll: app/db/driver.py
+argon2-cffi==25.1.0
+pypdf==7.4.2
+openpyxl==3.1.5
+cryptography==51.0.1
+xlrd==2.0.2
+fpdf2==2.9.0
+uharfbuzz==0.57.0
+python-docx==1.2.0
+fonttools==4.69.1
+# Text recognition for scanned pages (FR-6). The package brings its three models (16 MB) with it.
+rapidocr-onnxruntime==1.4.4
+pypdfium2==5.16.0
